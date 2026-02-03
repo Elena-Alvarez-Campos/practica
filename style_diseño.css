@@ -1,9 +1,17 @@
+/*Nuevos colores
+* #ffc2b2 (naranja fuerte pastel)
+*/
+
+
+
 body{
     display: flex;
     flex-direction: column;
     width: 100%;
-    margin: 0px 0px 0px 0px;
+    margin: 0px;
+    padding: 0px;
     font-family: "Lato", sans-serif;
+    font-weight: 600;
 }/*
 .contenedor{
     display: flex;
@@ -14,14 +22,32 @@ body{
    */
 h1{
     font-family: "Unbounded", sans-serif;
+    font-size: 43px;
+    text-align: center;
 }
+
+@keyframes fadeInUp { /*añadir una animación en el h1*/
+  0% {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0%);
+    opacity: 1;
+  }
+}
+
+.anim-fadeInUp{
+    animation: 2.5s fadeInUp;
+}
+
 header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #a9fc78;
-    height: 8vh;
-    color: black;
+    background-color: #ff6435;
+    height: 10vh;
+    color: #fff;
     position: sticky; 
     top: 0;
     z-index: 1000;
@@ -37,7 +63,7 @@ header {
 
 .nav-links a {
     text-decoration: none;
-    color: black;
+    color: #fff;
     transition: color 0.3s;
 }
 
@@ -52,6 +78,7 @@ header {
 
 .nombre_tienda h1{
     font-size:x-large;
+    text-align: center;
 }
 
 article{
@@ -67,7 +94,7 @@ article{
     /*background-image:url(https://marketplace.canva.com/EAFcLpiTbQU/2/0/1600w/canva-fondo-de-pantalla-abstracto-formas-org%C3%A1nicas-rosado-C4V5tMB1ipI.jpg);*/
     background: linear-gradient(pink,#ffe0b5 );
     background-repeat: no-repeat;
-
+    padding-top: 80vh;
     width: 100%;
     height: 100vh;
 }
