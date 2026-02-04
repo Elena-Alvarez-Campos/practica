@@ -26,6 +26,12 @@ h1{
     text-align: center;
 }
 
+span {
+    font-family: "Unbounded", sans-serif;
+    font-size: 30px;
+    text-align: center;
+}
+
 @keyframes fadeInUp { /*añadir una animación en el h1*/
   0% {
     transform: translateY(100%);
@@ -94,7 +100,7 @@ article{
     /*background-image:url(https://marketplace.canva.com/EAFcLpiTbQU/2/0/1600w/canva-fondo-de-pantalla-abstracto-formas-org%C3%A1nicas-rosado-C4V5tMB1ipI.jpg);*/
     background: linear-gradient(pink,#ffe0b5 );
     background-repeat: no-repeat;
-    padding-top: 80vh;
+    padding-top: 10vh;
     width: 100%;
     height: 100vh;
 }
